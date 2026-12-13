@@ -1,0 +1,43 @@
+/* Shared infrastructure for designs 4–6. Layouts are in individual files. */
+.new-stage,.product-stage{display:none}
+.theme-inner>span{display:none}
+.theme-inner{justify-content:space-between;gap:10px}
+.theme-picker{margin-left:0;gap:2px;flex:1}
+.theme-picker label{font-size:10px;padding:10px 9px}
+.scene-pause{font:inherit;cursor:pointer;background:var(--panel);color:var(--ink);border:1px solid var(--edge);padding:9px 12px;border-radius:4px;font-size:11px}
+.scene-pause[hidden]{display:none}
+
+#light:checked~#studio:checked~.site{--paper:#ffffff;--ink:#151a27;--muted:#515d72;--line:#d0d7e5;--soft:#f0f3f9;--accent:#244de2;--onaccent:#ffffff;--hero:#ffffff;--panel:#ffffff;--raised:#e4eafb;--field:#f6f8fc;--placeholder:#65718b;--bar:#ecf0f9;--edge:#6882b8;--contact:#e6ecfb;color-scheme:light}
+#dark:checked~#studio:checked~.site{--paper:#101522;--ink:#eff3ff;--muted:#b4c1df;--line:#3c4a69;--soft:#19223b;--accent:#a9bdff;--onaccent:#111c3b;--hero:#101522;--panel:#172039;--raised:#26385d;--field:#101a30;--placeholder:#a7b8d5;--bar:#0b111e;--edge:#819bd8;--contact:#0c1428;color-scheme:dark}
+#light:checked~#index-design:checked~.site{--paper:#f7f7f5;--ink:#252522;--muted:#62615e;--line:#cccac4;--soft:#eeede8;--accent:#80263d;--onaccent:#ffffff;--hero:#f7f7f5;--panel:#ffffff;--raised:#e5e3de;--field:#fafaf8;--placeholder:#79766f;--bar:#e9e7e1;--edge:#9d817f;--contact:#e8e4de;color-scheme:light}
+#dark:checked~#index-design:checked~.site{--paper:#1c1b1c;--ink:#f2ebec;--muted:#c0b4b8;--line:#51454a;--soft:#282326;--accent:#f4acbc;--onaccent:#32111d;--hero:#1c1b1c;--panel:#272226;--raised:#3c2b33;--field:#191417;--placeholder:#bcadb3;--bar:#141214;--edge:#af7a89;--contact:#21141a;color-scheme:dark}
+#light:checked~#orbit-design:checked~.site{--paper:#f1f6fc;--ink:#122b49;--muted:#526b85;--line:#c4d2e3;--soft:#e5eef9;--accent:#2358a6;--onaccent:#ffffff;--hero:#f1f6fc;--panel:#ffffff;--raised:#d5e4f6;--field:#f6f9ff;--placeholder:#647e9c;--bar:#e1eaf7;--edge:#7599c4;--contact:#dce9f8;color-scheme:light}
+#dark:checked~#orbit-design:checked~.site{--paper:#0c1726;--ink:#e5f0fc;--muted:#adc0d6;--line:#354f6d;--soft:#12233a;--accent:#8fc5ff;--onaccent:#0d2543;--hero:#0c1726;--panel:#162b44;--raised:#203f62;--field:#0b1c31;--placeholder:#9bb5d1;--bar:#08121e;--edge:#6e9bc9;--contact:#08182b;color-scheme:dark}
+#studio:checked~.site.site .theme-picker label[for="studio"]{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+#studio:focus-visible~.site label[for="studio"]{outline:3px solid #d67b28;outline-offset:3px}
+#index-design:checked~.site.site .theme-picker label[for="index-design"]{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+#index-design:focus-visible~.site label[for="index-design"]{outline:3px solid #d67b28;outline-offset:3px}
+#orbit-design:checked~.site.site .theme-picker label[for="orbit-design"]{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+#orbit-design:focus-visible~.site label[for="orbit-design"]{outline:3px solid #d67b28;outline-offset:3px}
+:is(#studio,#index-design,#orbit-design):checked~.site .hero-art>.system-head,:is(#studio,#index-design,#orbit-design):checked~.site .hero-art>.system-flow,:is(#studio,#index-design,#orbit-design):checked~.site .hero-art>.system-caption{display:none}
+:is(#studio,#index-design,#orbit-design):checked~.site .product-stage{display:block;min-width:0}
+:is(#studio,#index-design,#orbit-design):checked~.site .header{height:110px}
+:is(#studio,#index-design,#orbit-design):checked~.site h1,:is(#studio,#index-design,#orbit-design):checked~.site h2{letter-spacing:-.04em}
+:is(#studio,#index-design,#orbit-design):checked~.site p{line-height:1.75}
+:is(#studio,#index-design,#orbit-design):checked~.site .lead,:is(#studio,#index-design,#orbit-design):checked~.site .section-heading>p,:is(#studio,#index-design,#orbit-design):checked~.site .service-card p,:is(#studio,#index-design,#orbit-design):checked~.site .product-card>p,:is(#studio,#index-design,#orbit-design):checked~.site .feature p{font-size:16px}
+:is(#studio,#index-design,#orbit-design):checked~.site .hero-art{min-width:0}
+:is(#studio,#index-design,#orbit-design):checked~.site .service-card p{min-height:0}
+:is(#studio,#index-design,#orbit-design):checked~.site .caption{font-size:12px}
+:is(#studio,#index-design,#orbit-design):checked~.site .footer{border-top:1px solid var(--line);font-size:11px}
+:is(#studio,#index-design,#orbit-design):checked~.site .hero .button,:is(#studio,#index-design,#orbit-design):checked~.site .button{border-radius:3px;min-height:52px}
+:is(#studio,#index-design,#orbit-design):checked~.site .header-cta{border-radius:3px}
+:is(#studio,#index-design,#orbit-design):checked~.site .section{padding-block:100px}
+:is(#studio,#index-design,#orbit-design):checked~.site .feature h3{font-size:25px}
+:is(#studio,#index-design,#orbit-design):checked~.site .note p{font-size:14px}
+:is(#studio,#index-design,#orbit-design):checked~.site .product-hero{position:relative}
+html.lenis,html.lenis body{height:auto}html.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis-smooth iframe{pointer-events:none}
+@media(max-width:1100px){.theme-picker{flex-wrap:wrap}.theme-picker label{font-size:9px}.mode-picker label{font-size:10px;padding-inline:10px}}
+@media(max-width:760px){.theme-inner{gap:4px}.theme-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;flex-basis:100%}.theme-picker label{justify-content:center;text-align:center;padding:10px 4px;min-height:38px;font-size:9px}.mode-picker{margin-inline:auto}}
+
+@media(max-width:760px){:is(#studio,#index-design,#orbit-design):checked~.site .header{height:auto}:is(#studio,#index-design,#orbit-design):checked~.site .section{padding-block:60px}:is(#studio,#index-design,#orbit-design):checked~.site .lead,:is(#studio,#index-design,#orbit-design):checked~.site .section-heading>p,:is(#studio,#index-design,#orbit-design):checked~.site .service-card p,:is(#studio,#index-design,#orbit-design):checked~.site .product-card>p{font-size:14px}:is(#studio,#index-design,#orbit-design):checked~.site .caption{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

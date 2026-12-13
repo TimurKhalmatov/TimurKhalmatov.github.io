@@ -1,0 +1,68 @@
+/* Design 5 / Awwwards Web Design — Archive Index. */
+#index-design:checked~.site .index-stage{display:block}
+#index-design:checked~.site .hero{width:min(1200px,calc(100% - 96px));padding:60px 0 70px;background:var(--paper);color:var(--ink);display:block}
+#index-design:checked~.site .hero:after{display:none}
+#index-design:checked~.site h1,#index-design:checked~.site h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.04em}
+#index-design:checked~.site .hero-copy{display:grid;grid-template-columns:1.55fr 1fr;gap:0 65px;align-items:end}
+#index-design:checked~.site .hero-copy>.eyebrow{grid-column:1/-1;font-weight:400;font-size:12px;margin-bottom:32px}
+#index-design:checked~.site .hero h1{grid-column:1;grid-row:2/5;font-size:clamp(54px,6.1vw,88px);line-height:1.05;margin-bottom:0}
+#index-design:checked~.site .hero .lead{grid-column:2;margin:0;font-size:15px}
+#index-design:checked~.site .hero .actions{grid-column:2;gap:18px;margin-top:22px}
+#index-design:checked~.site .hero-tags{grid-column:1/-1;margin-block:35px}
+#index-design:checked~.site.site.site .hero-art{background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible}
+#index-design:checked~.site .index-stage{border-top:1px solid var(--ink)}
+#index-design:checked~.site .index-stage-caption{font-size:12px;margin:0;padding:16px 0;color:var(--muted)}
+#index-design:checked~.site .index-stage>a{display:flex;align-items:center;gap:35px;border-top:1px solid var(--line);padding:24px 12px;color:var(--ink);position:relative}
+#index-design:checked~.site .index-stage>a>span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+#index-design:checked~.site .index-stage strong{font-family:Georgia,'Times New Roman',serif;font-size:38px;font-weight:400;display:block}
+#index-design:checked~.site .index-stage small{font-size:12px;color:var(--muted);display:block;margin-top:10px}
+#index-design:checked~.site .index-stage b{margin-left:auto;font-size:28px;font-weight:400}
+#index-design:checked~.site .index-stage>a:hover{background:var(--raised)}
+#index-design:checked~.site .index-stage-note{display:flex;gap:25px;padding:22px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted);flex-wrap:wrap}
+#index-design:checked~.site .header-cta,#index-design:checked~.site .button{border-radius:0}
+#index-design:checked~.site .expertise-strip{display:none}
+#index-design:checked~.site .section-heading{display:grid;grid-template-columns:1.55fr 1fr;gap:65px}
+#index-design:checked~.site .section-heading h2{font-size:clamp(40px,4vw,58px)}
+#index-design:checked~.site .section-heading>p{max-width:none}
+#index-design:checked~.site .eyebrow{font-size:12px;font-weight:400}
+#index-design:checked~.site .service-grid{display:block;border-top:1px solid var(--ink)}
+#index-design:checked~.site .service-card,#index-design:checked~.site .service-card+.service-card{display:grid;grid-template-columns:1fr 1fr;gap:0 80px;padding:32px 0;border:0;border-bottom:1px solid var(--line);background:transparent}
+#index-design:checked~.site .card-top{display:none}
+#index-design:checked~.site .service-card h3{font-size:30px;font-weight:400;grid-row:1/3}
+#index-design:checked~.site .service-card h3 br{display:none}
+#index-design:checked~.site .service-card p{font-size:16px;margin-bottom:10px;min-height:0}
+#index-design:checked~.site .card-bottom{grid-column:2;border:0;padding:0;font-size:11px}
+#index-design:checked~.site .products-section{background:var(--soft)}
+#index-design:checked~.site .product-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+#index-design:checked~.site .product-card{padding:0;background:transparent;border:0;border-radius:0;display:flex}
+#index-design:checked~.site .product-meta{order:0;border-top:1px solid var(--ink);padding-top:18px;margin-bottom:23px}
+#index-design:checked~.site .product-image{order:1;height:300px;border:0;border-radius:0;margin:0 0 28px;background:var(--raised)}
+#index-design:checked~.site .product-card h3{order:2;font-family:Georgia,'Times New Roman',serif;font-size:41px;font-weight:400}
+#index-design:checked~.site .product-card h3 span{font-family:Persona,system-ui,sans-serif}
+#index-design:checked~.site .product-card>p{order:3;min-height:0;font-size:15px}
+#index-design:checked~.site .product-link{order:4;justify-content:start;gap:20px;padding:12px 0;font-weight:400}
+#index-design:checked~.site .product-meta>span:last-child{background:none;padding:0}
+#index-design:checked~.site .about{width:min(920px,calc(100% - 96px));padding:0;background:transparent;border:0;margin-block:25px 100px;margin-left:max(48px,calc((100vw - 1200px)/2));margin-right:auto}
+#index-design:checked~.site .about h2{font-size:clamp(40px,4.2vw,60px)}
+#index-design:checked~.site .steps article{border-top:1px solid var(--ink)}
+#index-design:checked~.site .contact h2{font-size:62px}
+#index-design:checked~.site form{border:1px solid var(--line);border-radius:0}
+#index-design:checked~.site .product-hero{display:grid;grid-template-columns:1.3fr 1fr;column-gap:70px;padding-block:25px 65px}
+#index-design:checked~.site .product-hero>:not(.product-stage){grid-column:1}
+#index-design:checked~.site .product-hero .breadcrumb{grid-column:1/-1}
+#index-design:checked~.site .product-hero h1{font-size:clamp(46px,4.5vw,65px)}
+#index-design:checked~.site .product-stage{grid-column:2;grid-row:2/9;align-self:center}
+#index-design:checked~.site .product-stage .index-stage strong{font-size:29px}
+#index-design:checked~.site .product-stage .index-stage>a{gap:20px;padding-inline:0}
+#index-design:checked~.site .product-stage .index-stage-note{gap:12px;font-size:10px}
+#index-design:checked~.site .feature-grid{border-top:1px solid var(--line);gap:0 40px}
+#index-design:checked~.site .feature{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:30px 0}
+#index-design:checked~.site .screenshot-grid figure{padding:0;background:transparent;border:0;border-radius:0}
+#index-design:checked~.site .screenshot-grid img{border-radius:0}
+#index-design:checked~.site .screenshot-grid figcaption{padding-inline:0}
+.index-rail{display:none}
+#index-design:checked~.site .index-rail{position:fixed;right:13px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:9px;z-index:5}
+.index-rail a{width:7px;height:7px;border-radius:50%;background:var(--muted);opacity:.4;outline-offset:5px}
+.index-rail a[aria-current=true]{opacity:1;background:var(--accent);height:22px;border-radius:5px}
+@media(max-width:1100px){#index-design:checked~.site .hero{width:calc(100% - 64px)}#index-design:checked~.site .hero-copy,#index-design:checked~.site .section-heading{column-gap:30px}#index-design:checked~.site .hero h1{font-size:63px}#index-design:checked~.site .service-card,#index-design:checked~.site .service-card+.service-card{gap:0 40px}#index-design:checked~.site .product-grid{gap:30px}#index-design:checked~.site .about{width:calc(100% - 96px);margin-left:32px}#index-design:checked~.site .product-hero{column-gap:35px}#index-design:checked~.site .contact h2{font-size:49px}}
+@media(max-width:760px){#index-design:checked~.site .hero{width:calc(100% - 36px);padding:30px 0 40px}#index-design:checked~.site .hero-copy{display:block}#index-design:checked~.site .hero h1{font-size:clamp(40px,10vw,58px);margin-bottom:25px}#index-design:checked~.site .hero .actions{margin-top:22px}#index-design:checked~.site .index-stage strong{font-size:30px}#index-design:checked~.site .index-stage>a{gap:20px;padding-inline:0}#index-design:checked~.site .index-stage small{font-size:10px}#index-design:checked~.site .index-stage-note{gap:15px;font-size:10px}#index-design:checked~.site .section-heading{display:block}#index-design:checked~.site .section-heading h2{font-size:36px}#index-design:checked~.site .service-card,#index-design:checked~.site .service-card+.service-card{display:block;padding:25px 0}#index-design:checked~.site .service-card h3{font-size:24px}#index-design:checked~.site .service-card p{font-size:14px}#index-design:checked~.site .product-grid{grid-template-columns:1fr;gap:40px}#index-design:checked~.site .product-image{height:250px}#index-design:checked~.site .product-card h3{font-size:36px}#index-design:checked~.site .product-card>p{font-size:14px}#index-design:checked~.site .about{width:calc(100% - 36px);margin:0 auto 60px}#index-design:checked~.site .about h2{font-size:34px}#index-design:checked~.site .contact h2{font-size:43px}#index-design:checked~.site .product-hero{display:block;padding-block:20px 45px}#index-design:checked~.site .product-hero h1{font-size:40px}#index-design:checked~.site .product-stage{margin-top:40px}#index-design:checked~.site .index-rail{display:none}}

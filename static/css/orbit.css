@@ -1,0 +1,48 @@
+/* Design 6 / 3D Website Architect — explorable software architecture. */
+#orbit-design:checked~.site .orbit-stage{display:block}
+#orbit-design:checked~.site .hero{width:min(1200px,calc(100% - 96px));padding:65px 0 75px;background:var(--paper);color:var(--ink);grid-template-columns:1fr 1.15fr;gap:55px;align-items:center}
+#orbit-design:checked~.site .hero:after{display:none}
+#orbit-design:checked~.site .hero h1{font-size:clamp(44px,4.3vw,62px);line-height:1.12;font-weight:600}
+#orbit-design:checked~.site .hero .lead{font-size:15px}
+#orbit-design:checked~.site.site.site .hero-art{border:1px solid var(--edge);border-radius:15px;background:var(--soft);box-shadow:none;overflow:hidden}
+#orbit-design:checked~.site .orbit-stage-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 24px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);min-height:70px}
+#orbit-design:checked~.site .orbit-stage>p{font-size:11px;color:var(--muted);padding:18px 24px;border-top:1px solid var(--line);margin:0}
+#orbit-design:checked~.site .orbit-viewport{position:relative;height:400px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,var(--raised),var(--soft) 75%)}
+#orbit-design:checked~.site .orbit-canvas{position:absolute;inset:0;pointer-events:none}
+#orbit-design:checked~.site .orbit-canvas canvas{display:block;width:100%;height:100%}
+#orbit-design:checked~.site .scene-fallback{display:flex;flex-direction:column;gap:18px;padding:37px 60px;position:relative;z-index:1;transition:opacity .2s ease}
+#orbit-design:checked~.site .scene-fallback>div{border:1px solid var(--edge);padding:17px 20px;background:var(--panel);box-shadow:8px 8px 0 var(--raised);border-radius:5px}
+#orbit-design:checked~.site .scene-fallback>div:nth-child(2){margin-left:22px}
+#orbit-design:checked~.site .scene-fallback>div:nth-child(3){margin-left:44px}
+#orbit-design:checked~.site .scene-fallback span{font-size:10px;color:var(--muted);margin-right:15px}
+#orbit-design:checked~.site .scene-fallback strong{font-size:18px;font-weight:600}
+#orbit-design:checked~.site .scene-fallback small{display:block;font-size:10px;color:var(--muted);margin-top:8px}
+#orbit-design:checked~.site .scene-labels{display:none}
+#orbit-design:checked~.site .scene-ready .scene-fallback{opacity:0;pointer-events:none}
+#orbit-design:checked~.site .scene-ready .scene-labels{position:absolute;inset:40px 18px 35px auto;display:flex;flex-direction:column;justify-content:space-between;z-index:2;pointer-events:none}
+#orbit-design:checked~.site .scene-labels span{font-size:11px;background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:8px 12px;border-radius:4px;box-shadow:0 3px 12px #0000000c}
+#orbit-design:checked~.site .button,#orbit-design:checked~.site .header-cta{border-radius:7px}
+#orbit-design:checked~.site .section-heading h2{font-size:clamp(34px,3.8vw,52px)}
+#orbit-design:checked~.site .service-grid{gap:20px;border:0}
+#orbit-design:checked~.site .service-card,#orbit-design:checked~.site .service-card+.service-card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:30px}
+#orbit-design:checked~.site .service-card h3{font-size:25px}
+#orbit-design:checked~.site .service-card p{font-size:14px;min-height:125px}
+#orbit-design:checked~.site .product-grid{gap:26px}
+#orbit-design:checked~.site .product-card{border:1px solid var(--edge);border-radius:12px;background:var(--panel);padding:30px 30px 0}
+#orbit-design:checked~.site .product-card h3{font-size:36px}
+#orbit-design:checked~.site .product-card>p{min-height:100px;font-size:15px}
+#orbit-design:checked~.site .product-image{height:285px;border-radius:8px 8px 0 0}
+#orbit-design:checked~.site .about{border-radius:12px;border:1px solid var(--edge);padding:55px;background:var(--raised)}
+#orbit-design:checked~.site .about h2{font-size:44px}
+#orbit-design:checked~.site .steps article{border-top:2px solid var(--edge)}
+#orbit-design:checked~.site .contact h2{font-size:47px}
+#orbit-design:checked~.site form{border-radius:12px;border:1px solid var(--edge)}
+#orbit-design:checked~.site .product-hero{display:grid;grid-template-columns:1fr 1fr;column-gap:55px;padding-block:25px 65px}
+#orbit-design:checked~.site .product-hero>:not(.product-stage){grid-column:1}
+#orbit-design:checked~.site .product-hero .breadcrumb{grid-column:1/-1}
+#orbit-design:checked~.site .product-hero h1{font-size:clamp(42px,4vw,58px)}
+#orbit-design:checked~.site .product-stage{grid-column:2;grid-row:2/9;align-self:center;border:1px solid var(--edge);border-radius:15px;background:var(--soft);overflow:hidden}
+#orbit-design:checked~.site .feature{border-radius:9px;background:var(--panel);border-color:var(--edge)}
+#orbit-design:checked~.site .screenshot-grid figure{border-radius:10px;border-color:var(--edge);padding:18px}
+@media(max-width:1100px){#orbit-design:checked~.site .hero{width:calc(100% - 64px);gap:30px}#orbit-design:checked~.site .hero h1{font-size:46px}#orbit-design:checked~.site .scene-fallback{padding-inline:30px}#orbit-design:checked~.site .service-card,#orbit-design:checked~.site .service-card+.service-card{padding:25px}#orbit-design:checked~.site .service-card h3{font-size:22px}#orbit-design:checked~.site .service-card p{min-height:170px}#orbit-design:checked~.site .product-hero{column-gap:30px}#orbit-design:checked~.site .product-hero h1{font-size:43px}#orbit-design:checked~.site .product-card h3{font-size:30px}}
+@media(max-width:760px){#orbit-design:checked~.site .hero{width:calc(100% - 36px);grid-template-columns:1fr;padding:30px 0 45px;gap:35px}#orbit-design:checked~.site .hero h1{font-size:clamp(37px,9vw,54px)}#orbit-design:checked~.site .orbit-viewport{height:340px}#orbit-design:checked~.site .scene-fallback{padding:25px 25px;gap:15px}#orbit-design:checked~.site .scene-fallback>div{padding:15px}#orbit-design:checked~.site .scene-fallback>div:nth-child(2){margin-left:12px}#orbit-design:checked~.site .scene-fallback>div:nth-child(3){margin-left:24px}#orbit-design:checked~.site .orbit-stage-head{padding-inline:18px;font-size:11px}#orbit-design:checked~.site .orbit-stage>p{padding-inline:18px;font-size:10px}#orbit-design:checked~.site .scene-ready .scene-labels{right:12px;inset-block:35px}#orbit-design:checked~.site .scene-labels span{font-size:9px;padding:6px 8px}#orbit-design:checked~.site .service-card,#orbit-design:checked~.site .service-card+.service-card{padding:25px}#orbit-design:checked~.site .service-card p{min-height:0}#orbit-design:checked~.site .product-grid{grid-template-columns:1fr}#orbit-design:checked~.site .product-card{padding:25px 22px 0}#orbit-design:checked~.site .product-card>p{min-height:0}#orbit-design:checked~.site .product-image{height:260px}#orbit-design:checked~.site .about{padding:32px 25px}#orbit-design:checked~.site .about h2{font-size:31px}#orbit-design:checked~.site .contact h2{font-size:37px}#orbit-design:checked~.site .product-hero{display:block;padding-block:20px 45px}#orbit-design:checked~.site .product-hero h1{font-size:38px}#orbit-design:checked~.site .product-stage{margin-top:35px}#orbit-design:checked~.site .section-heading h2{font-size:33px}}

@@ -1,0 +1,148 @@
+/* Persona Profi / Motion
+   Animate: CSS as the smallest tool; transform/opacity; strong ease-out.
+   Better Motion: short press feedback, interruptible hover, semantic staging.
+   ScrollTrigger: start/end/scrub model translated to native view timelines.
+   No JS/GSAP runtime: scroll effects progressively enhance supported browsers.
+   Purposes: explain the development flow; guide first-load reading; acknowledge
+   interaction. Forms and their contents never move. No infinite animations. */
+.site{--ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1);--motion-fast:150ms;--motion-ui:250ms}
+
+/* Small, reversible responses. Colors switch instantly to avoid washed-out themes. */
+.site .button,.site .header-cta,.site .product-link,.site .text-link,.site .flow-product{
+ transition-property:transform,opacity;
+ transition-duration:var(--motion-fast);
+ transition-timing-function:var(--ease-out);
+}
+.site .header nav a{position:relative}
+.site .header nav a::after{content:'';position:absolute;inset:auto 0 7px;height:1px;background:currentColor;opacity:0;transform:scaleX(.9);transform-origin:left;transition:opacity 150ms ease,transform 150ms var(--ease-out);pointer-events:none}
+.site .button span,.site .header-cta span,.site .product-link>span,.site .text-link>span{display:inline-block;transition:transform 150ms var(--ease-out)}
+.site .theme-picker label,.site .mode-picker label{transition:opacity 150ms ease}
+.site .hero-art{isolation:isolate}
+
+@media(prefers-reduced-motion:no-preference){
+ .site .button:not(:disabled):active:not(:focus-visible){transform:scale(.96)}
+
+ /* 1 — Corporate: ordered assembly, no ornamental loops. */
+ #corporate:checked~.site .hero-copy>.eyebrow,
+ #corporate:checked~.site .hero-copy>h1,
+ #corporate:checked~.site .hero-copy>.lead,
+ #corporate:checked~.site .hero-copy>.actions,
+ #corporate:checked~.site .hero-copy>.hero-tags{animation:pp-assemble 450ms var(--ease-out) both}
+ #corporate:checked~.site .hero-copy>h1{animation-delay:80ms}
+ #corporate:checked~.site .hero-copy>.lead{animation-delay:160ms}
+ #corporate:checked~.site .hero-copy>.actions{animation-delay:240ms}
+ #corporate:checked~.site .hero-copy>.hero-tags{animation-delay:300ms}
+ #corporate:checked~.site .hero-art .flow-input{animation:pp-assemble 450ms var(--ease-out) 160ms both}
+ #corporate:checked~.site .hero-art .flow-engine{animation:pp-assemble 450ms var(--ease-out) 360ms both}
+ #corporate:checked~.site .hero-art .flow-product{animation:pp-assemble 450ms var(--ease-out) 560ms backwards}
+ #corporate:checked~.site .hero-art .flow-product:nth-child(2){animation-delay:640ms}
+ #corporate:checked~.site .hero-art .flow-connector{animation:pp-connector 300ms var(--ease-out) 300ms both;transform-origin:top}
+ #corporate:checked~.site .hero-art .flow-engine+.flow-connector{animation-delay:500ms}
+ #corporate:checked~.site .product-hero>h1{animation:pp-assemble 450ms var(--ease-out) both}
+ #corporate:checked~.site .product-hero>.lead{animation:pp-assemble 450ms var(--ease-out) 100ms both}
+ #corporate:checked~.site .product-hero>.actions{animation:pp-assemble 450ms var(--ease-out) 200ms backwards}
+
+ /* 2 — Graphite: lateral alignment and a single sweep across the system. */
+ #modern:checked~.site .hero-copy>h1,
+ #modern:checked~.site .product-hero>h1{animation:pp-align 500ms var(--ease-out) both}
+ #modern:checked~.site .hero-copy>.lead,
+ #modern:checked~.site .product-hero>.lead{animation:pp-align 450ms var(--ease-out) 100ms both}
+ #modern:checked~.site .hero-copy>.actions,
+ #modern:checked~.site .product-hero>.actions{animation:pp-align 400ms var(--ease-out) 200ms backwards}
+ #modern:checked~.site .hero-art{animation:pp-panel 600ms var(--ease-out) 120ms backwards}
+ #modern:checked~.site .hero-art::after{content:'';position:absolute;inset:0;pointer-events:none;border-left:2px solid var(--accent);opacity:0;animation:pp-scan 1100ms var(--ease-in-out) 300ms both;z-index:2}
+ #modern:checked~.site .engine-parts span{animation:pp-align 300ms var(--ease-out) 260ms backwards}
+ #modern:checked~.site .engine-parts span:nth-child(2){animation-delay:340ms}
+ #modern:checked~.site .engine-parts span:nth-child(3){animation-delay:420ms}
+ #modern:checked~.site .flow-product{animation:pp-align 400ms var(--ease-out) 500ms backwards}
+ #modern:checked~.site .flow-product:nth-child(2){animation-delay:600ms}
+
+ /* 3 — Editorial: a calm opening of the page and subtle image depth. */
+ #third:checked~.site .hero-copy>h1,
+ #third:checked~.site .product-hero>h1{animation:pp-page-open 700ms var(--ease-out) both;transform-origin:left bottom}
+ #third:checked~.site .hero-copy>.eyebrow,
+ #third:checked~.site .hero-copy>.lead,
+ #third:checked~.site .product-hero>.lead{animation:pp-dissolve 600ms ease 160ms both}
+ #third:checked~.site .hero-copy>.actions,
+ #third:checked~.site .product-hero>.actions{animation:pp-dissolve 500ms ease 320ms backwards}
+ #third:checked~.site .hero-art{animation:pp-editorial-panel 800ms var(--ease-out) 180ms backwards}
+ #third:checked~.site .system-head{animation:pp-dissolve 450ms ease 400ms backwards}
+ #third:checked~.site .flow-products{animation:pp-dissolve 600ms ease 550ms backwards}
+
+ /* Native scroll timelines: entry completes before visitors start reading.
+    Static is the default outside @supports; no content depends on animation.
+    Scroll is direct input (linear progress); no scroll hijacking or pinned forms. */
+ @supports (animation-timeline:view()) and (animation-range:entry 0% entry 100%){
+  #corporate:checked~.site :is(.service-card,.product-card,.steps article,.feature,.screenshot-grid figure){
+   animation:pp-assemble linear both;
+   animation-timeline:view();
+   animation-range:entry 0% entry 80%;
+  }
+  #modern:checked~.site :is(.service-card,.product-card,.steps article,.feature,.screenshot-grid figure){
+   animation:pp-align linear both;
+   animation-timeline:view();
+   animation-range:entry 0% entry 75%;
+  }
+  #modern:checked~.site .product-card:nth-child(even),
+  #modern:checked~.site .screenshot-grid figure:nth-child(even){animation-name:pp-align-reverse}
+  #third:checked~.site :is(.section-heading,.service-card,.steps article,.feature,.about){
+   animation:pp-dissolve linear both;
+   animation-timeline:view();
+   animation-range:entry 0% entry 75%;
+  }
+  #third:checked~.site :is(.product-image img,.screenshot-grid img){
+   animation:pp-image-settle linear both;
+   animation-timeline:view();
+   animation-range:entry 0% entry 100%;
+   transform-origin:50% 25%;
+  }
+  #third:checked~.site .screenshot-grid figure{overflow:hidden}
+  #corporate:checked~.site .about{animation:pp-assemble linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  #modern:checked~.site .about{animation:pp-panel linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ }
+}
+
+/* Pointer-only embellishments never stick on touch screens. */
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+ .site .header nav a:hover::after{opacity:1;transform:scaleX(1)}
+ #corporate:checked~.site .button:hover>span,
+ #corporate:checked~.site .product-link:hover>span{transform:translate(2px,-2px)}
+ #modern:checked~.site .product-link:hover>span,
+ #modern:checked~.site .text-link:hover>span{transform:translateX(4px)}
+ #modern:checked~.site .button:hover{transform:translateY(-2px)}
+ #modern:checked~.site .flow-product:hover{transform:translateX(3px)}
+ #third:checked~.site .button:hover>span,
+ #third:checked~.site .product-link:hover>span{transform:rotate(-12deg)}
+ #third:checked~.site .flow-product:hover{transform:translateY(-2px)}
+}
+
+@keyframes pp-assemble{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pp-connector{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:scaleY(1)}}
+@keyframes pp-align{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}
+@keyframes pp-align-reverse{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:translateX(0)}}
+@keyframes pp-panel{from{opacity:0;transform:perspective(1000px) rotateY(-3deg) scale(.98)}to{opacity:1;transform:perspective(1000px) rotateY(0) scale(1)}}
+@keyframes pp-scan{0%{opacity:0;transform:translateX(0)}15%{opacity:.7}85%{opacity:.7}100%{opacity:0;transform:translateX(100%)}}
+@keyframes pp-page-open{from{opacity:0;transform:translateY(12px) rotate(-.6deg)}to{opacity:1;transform:translateY(0) rotate(0)}}
+@keyframes pp-editorial-panel{from{opacity:0;transform:translateY(16px) rotate(.6deg)}to{opacity:1;transform:translateY(0) rotate(0)}}
+@keyframes pp-image-settle{from{opacity:.65;transform:scale(1.025) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes pp-dissolve{from{opacity:0}to{opacity:1}}
+
+/* Keyboard focus bypasses decorative entrances, so navigation is never hidden. */
+.site :is(.hero-art,.hero-copy,.product-hero,.service-card,.product-card,.steps article,.feature,.about,.screenshot-grid figure):focus-within,
+.site :is(.hero-art,.hero-copy,.product-hero,.service-card,.product-card,.steps article,.feature,.about,.screenshot-grid figure):focus-within *{
+ animation:none!important;
+ opacity:1!important;
+ transform:none!important;
+}
+.site a:focus-visible::after{opacity:1;transform:none}
+
+/* No positional effects for visitors who request reduced motion. */
+@media(prefers-reduced-motion:reduce){
+ .site *, .site *::before,.site *::after{animation:none!important;transition:none!important}
+ .site .button,.site .product-link,.site .text-link{transition:opacity 150ms ease!important}
+}
+@media(max-width:760px){
+ #modern:checked~.site .hero-art::after{display:none}
+}
+/* Keep the decorative scan inside the system panel. */
+.site .hero-art{overflow:clip}

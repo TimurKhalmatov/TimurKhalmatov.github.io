@@ -1,0 +1,117 @@
+/* Третье направление: светлая инженерная редакция.
+   Палитра: белый #FFFFFF, туман #F3F5F1, хвоя #214F43,
+   чернила #24332D, вторичный #5C6C62, линия #D4DED5.
+   Контраст шрифтов: Georgia в крупных заголовках и Persona в интерфейсе.
+   План: [текст + схема] → [услуги] → [широкие продукты].
+   Отличие от двух существующих тем — светлый первый экран, антиква,
+   горизонтальная подача продуктов. Декорации не подменяют содержание. */
+.theme-picker{display:flex;align-items:center;gap:5px;padding-block:6px;flex-wrap:wrap}
+.theme-picker label{font-size:11px;line-height:1.4;padding:10px 13px;border:1px solid transparent;border-radius:4px;cursor:pointer;min-height:36px;display:flex;align-items:center}
+.theme-picker label:hover{border-color:currentColor}
+#corporate:checked~.site .theme-picker label[for=corporate]{background:#fff;color:#182d41;border-color:#c3d0dc}
+#modern:checked~.site .theme-picker label[for=modern]{background:#344653;color:#f5f7fa;border-color:#7493a5}
+#third:checked~.site .theme-picker label[for=third]{background:#214f43;color:#fff;border-color:#214f43}
+#corporate:focus-visible~.site label[for=corporate],#modern:focus-visible~.site label[for=modern],#third:focus-visible~.site label[for=third]{outline:3px solid #d67b28;outline-offset:3px}
+#third:checked~.site{--accent:#214f43;--ink:#24332d;--muted:#5c6c62;--line:#d4ded5;--soft:#f3f5f1;--paper:#fff;color-scheme:light}
+#third:checked~.site .theme-bar{background:#edf1eb;color:#45574c}
+#third:checked~.site .header{height:110px}
+#third:checked~.site .brand-icon i{background:#214f43}
+#third:checked~.site .header-cta{border-color:#a6b8ad;border-radius:25px}
+#third:checked~.site .header-cta:hover{background:#edf3ee}
+#third:checked~.site h1,#third:checked~.site h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em;line-height:1.12}
+#third:checked~.site .hero{width:min(1200px,calc(100% - 96px));padding:65px 0 75px;background:#fff;color:#24332d;grid-template-columns:1.05fr 1fr;gap:70px}
+#third:checked~.site .hero:after{display:none}
+#third:checked~.site .hero h1{font-size:clamp(46px,4.7vw,68px);font-weight:400;line-height:1.12}
+#third:checked~.site .eyebrow{color:#466c58;font-weight:400}
+#third:checked~.site .hero .lead{color:#5c6c62;font-size:15px}
+#third:checked~.site .status-dot{background:#6e9178}
+#third:checked~.site .button{background:#214f43;color:#fff;border-radius:26px;padding-inline:26px}
+#third:checked~.site .button:hover{background:#163d32;box-shadow:none}
+#third:checked~.site .hero .text-link:hover{color:#214f43}
+#third:checked~.site .hero-tags span{color:#617567}
+#third:checked~.site .hero-tags span+span{border-color:#c7d4cb}
+#third:checked~.site .hero-art{background:#f0f4ee;border:0;border-radius:2px;box-shadow:14px 14px 0 #e2eae0;color:#24332d}
+#third:checked~.site .system-head{border-color:#cbd8cc;color:#3c5a49;padding:20px 24px}
+#third:checked~.site .system-mark,#third:checked~.site .system-live{color:#597c63}
+#third:checked~.site .system-flow{padding:25px}
+#third:checked~.site .flow-label{color:#526f5a}
+#third:checked~.site .flow-input{background:#fff;border-color:#c7d6c9;border-radius:0;padding:20px}
+#third:checked~.site .flow-input strong{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400}
+#third:checked~.site .flow-input p{color:#5c6c62}
+#third:checked~.site .flow-connector{background:#91aa96}
+#third:checked~.site .flow-connector:after{border-color:#6b8c71}
+#third:checked~.site .flow-engine{border-color:#9bb39e;border-radius:0}
+#third:checked~.site .engine-parts span{background:#e2ebe0;border-color:#c1d0c0;color:#31533b;border-radius:2px}
+#third:checked~.site .engine-parts .ai-part{background:#dce9df;color:#214f43;border-color:#9bb9a3}
+#third:checked~.site .flow-product{background:#fff;color:#24332d;border-radius:0;border:1px solid #c5d5c9}
+#third:checked~.site .flow-product:hover{box-shadow:0 0 0 1px #709b7e}
+#third:checked~.site .flow-product small{color:#5c6c62}
+#third:checked~.site .app-symbol{color:#3f7b5d}
+#third:checked~.site .system-caption{color:#5c6c62}
+#third:checked~.site .expertise-strip{background:#f3f5f1;border-block:1px solid #d4ded5}
+#third:checked~.site .expertise-strip span:not(:first-child){color:#6e9178}
+#third:checked~.site .service-grid{border-top:0;gap:28px}
+#third:checked~.site .service-card,#third:checked~.site .service-card+.service-card{border:0;border-top:2px solid #a9c2ad;padding:28px 12px 0 0;background:transparent}
+#third:checked~.site .service-card h3{font-size:23px}
+#third:checked~.site .icon{color:#4d765d}
+#third:checked~.site .card-bottom{border-color:#d4ded5}
+#third:checked~.site .products-section{background:#f3f5f1}
+#third:checked~.site .product-grid{grid-template-columns:1fr;gap:32px}
+#third:checked~.site .product-card{display:grid;grid-template-columns:1fr 1.1fr;column-gap:45px;padding:32px 32px 0;border:0;border-radius:0;background:#fff;align-items:start}
+#third:checked~.site .product-meta{grid-column:1;margin-bottom:20px}
+#third:checked~.site .product-meta>span:last-child{background:#eaf1e9;color:#3f644a}
+#third:checked~.site .product-card h3{grid-column:1;font-family:Georgia,'Times New Roman',serif;font-size:40px;font-weight:400;margin-bottom:15px}
+#third:checked~.site .product-card h3 span{font-family:Persona,system-ui,sans-serif}
+#third:checked~.site .product-card>p{grid-column:1;min-height:0;margin-bottom:20px}
+#third:checked~.site .product-image{grid-column:2;grid-row:1/5;align-self:stretch;height:310px;min-height:100%;margin:0;border-color:#cbd8ce;border-radius:0;background:#edf3ee}
+#third:checked~.site .product-image:has(img[src*="docassist"]){background:#e4eeea;padding-inline:30px}
+#third:checked~.site .product-link{grid-column:1;padding:12px 0 28px;color:#214f43}
+#third:checked~.site .steps article{border-color:#a8c0ad}
+#third:checked~.site .about{background:#edf3ec;border:0;border-left:3px solid #648a6d;border-radius:0;padding:52px 56px}
+#third:checked~.site .about h2{font-size:45px;max-width:950px}
+#third:checked~.site .contact{background:#214f43;color:#fff}
+#third:checked~.site .contact h2{font-size:53px;font-weight:400}
+#third:checked~.site .contact .eyebrow{color:#d0e0d4}
+#third:checked~.site .contact-grid>div>p:not(.eyebrow){color:#d8e5dd}
+#third:checked~.site form{border:0;border-radius:2px;background:#fff;color:#24332d}
+#third:checked~.site input:not([type=checkbox]),#third:checked~.site textarea,#third:checked~.site select{background:#f8faf7;border-color:#bacdbf;border-radius:2px;color:#24332d}
+#third:checked~.site input::placeholder,#third:checked~.site textarea::placeholder{color:#657c6e}
+#third:checked~.site .product-wordmark{color:#214f43}
+#third:checked~.site .product-hero h1{font-size:clamp(46px,5.3vw,74px);max-width:1000px}
+#third:checked~.site .feature{background:#fff;border:0;border-top:2px solid #bacfbd;border-radius:0}
+#third:checked~.site .note{border-color:#688e73}
+#third:checked~.site .screenshot-grid figure{background:#edf3eb;border-color:#ccd9cb;border-radius:0}
+#third:checked~.site .screenshot-grid img{border-radius:0;border-color:#c1d0c3}
+@media(max-width:1100px){
+ #third:checked~.site .hero{width:calc(100% - 64px);gap:35px;padding-block:45px 60px}
+ #third:checked~.site .hero h1{font-size:50px}
+ #third:checked~.site .product-card{column-gap:30px;padding:28px 28px 0}
+ #third:checked~.site .product-card h3{font-size:35px}
+ #third:checked~.site .product-image{height:330px}
+ #third:checked~.site .about h2{font-size:39px}
+}
+@media(max-width:760px){
+ .theme-inner{flex-wrap:wrap;justify-content:center}
+ .theme-picker{justify-content:center;gap:2px;width:100%}
+ .theme-picker label{font-size:9px;padding:11px 8px;min-height:38px}
+ #third:checked~.site .header{height:auto}
+ #third:checked~.site .hero{width:calc(100% - 36px);grid-template-columns:1fr;gap:34px;padding:30px 0 45px}
+ #third:checked~.site .hero h1{font-size:clamp(38px,9vw,56px)}
+ #third:checked~.site .hero .lead{font-size:14px}
+ #third:checked~.site .hero-art{box-shadow:6px 6px 0 #e2eae0}
+ #third:checked~.site .system-head{padding-inline:19px}
+ #third:checked~.site .system-flow{padding:20px}
+ #third:checked~.site .flow-input strong{font-size:24px}
+ #third:checked~.site .service-card,#third:checked~.site .service-card+.service-card{padding:24px 0}
+ #third:checked~.site .product-card{display:flex;padding:25px 22px 0;gap:0}
+ #third:checked~.site .product-card h3{font-size:34px}
+ #third:checked~.site .product-image{height:265px;min-height:0;align-self:stretch;margin-top:8px}
+ #third:checked~.site .product-link{padding-block:22px;width:100%}
+ #third:checked~.site .about{padding:32px 25px}
+ #third:checked~.site .about h2{font-size:32px}
+ #third:checked~.site .contact h2{font-size:40px}
+ #third:checked~.site .product-hero h1{font-size:clamp(37px,9vw,55px)}
+}
+@media(max-width:360px){.theme-picker label{font-size:8px;padding-inline:7px}#third:checked~.site .hero h1{font-size:35px}}
+/* Радиокнопки сохраняют клавиатурное управление и не влияют на геометрию страницы. */
+.theme-input[type=radio]{position:absolute;width:1px;height:1px;min-height:0;padding:0;margin:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0}
